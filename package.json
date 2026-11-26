@@ -1,5 +1,5 @@
 {
-  "name": "@antonsoloviev/nautikon",
+  "name": "@anthonymercer/nautikon",
   "version": "0.1.0",
   "private": true,
   "description": "Read an Athenian sea-loan contract in Greek and change the voyage facts that control its debt, deductions and collateral.",
