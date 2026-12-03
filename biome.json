@@ -8,6 +8,7 @@
       "!public",
       "!package-lock.json",
       "!examples",
+      "!src/kit",
       "!test-results"
     ]
   },

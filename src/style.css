@@ -22,17 +22,55 @@
   font-display: swap;
   unicode-range: U+1F00-1FFF;
 }
-:root {
-  --paper: #f8f3e7;
-  --ink: #173b4b;
+/* Colours are workshop-kit tokens (src/kit/tokens.css), set here for Nautikon's two themes. */
+:root,
+[data-theme="light"] {
+  --kit-ground: #f8f3e7;
+  --kit-surface: #e9e4d5;
+  --kit-ink: #173b4b;
+  --kit-muted: #4c6268;
+  --kit-rule: #a6b0ab;
+  --kit-accent: #a53523;
+  --kit-accent-ink: #f8f3e7;
+  --kit-positive: #173b4b;
+  --kit-warning: #a53523;
+  --kit-focus: #a53523;
+  --paper: var(--kit-ground);
+  --ink: var(--kit-ink);
   --red: #a53523;
-  --muted: #4c6268;
-  --line: #a6b0ab;
-  --wash: #e9e4d5;
-  font:
-    20px / 1.5 Gentium,
-    Georgia,
-    serif;
+  --muted: var(--kit-muted);
+  --line: var(--kit-rule);
+  --wash: var(--kit-surface);
+  --fig-sea: #b9cbd0;
+  --fig-coast: #698895;
+  --fig-sand: #f6efde;
+  /* The voyage panel is drawn light on dark in both themes. */
+  --cargo-ground: #173b4b;
+}
+/* The Aegean at night: the same inks on a dark sea. Screen only, so printing stays on paper. */
+@media screen {
+  [data-theme="dark"] {
+    --kit-ground: #0f1a21;
+    --kit-surface: #17252e;
+    --kit-ink: #e9e1cc;
+    --kit-muted: #a9b5b2;
+    --kit-rule: #3a4b50;
+    --kit-accent: #ee8166;
+    --kit-accent-ink: #0f1a21;
+    --kit-positive: #e9e1cc;
+    --kit-warning: #ee8166;
+    --kit-focus: #ee8166;
+    --red: #ee8166;
+    --fig-sea: #1f3a46;
+    --fig-coast: #6f93a2;
+    --fig-sand: #2a2a22;
+  }
+}
+:root {
+  --kit-root-size: 20px;
+  --kit-font-ui: Gentium, Georgia, serif;
+  font-family: Gentium, Georgia, serif;
+  line-height: 1.5;
   color: var(--ink);
   background: var(--paper);
   scroll-behavior: smooth;
@@ -613,7 +651,7 @@ footer #offline {
 }
 @media (max-width: 620px) {
   :root {
-    font-size: 19px;
+    font-size: calc(19px * var(--kit-text-scale));
     scroll-behavior: auto;
   }
   header {
@@ -746,7 +784,7 @@ footer #offline {
   padding-bottom: 1.4rem;
 }
 #cargo {
-  background: var(--ink);
+  background: var(--cargo-ground);
 }
 #cargo svg {
   max-height: 280px;
@@ -904,4 +942,67 @@ footer #offline {
 .claim-facts div {
   padding: 0.4rem 0;
   border-bottom: 1px solid var(--line);
+}
+
+/* Workshop kit: the Officina mark and Settings in the header; related workshops and the shelf footer below. */
+header {
+  flex-wrap: wrap;
+  row-gap: 0.6rem;
+}
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+footer #kit-more {
+  padding-block: 0.5rem 1.4rem;
+}
+footer #kit-footer {
+  margin-block: 0.6rem 0.8rem;
+}
+
+/* Drawings: the TypeScript draws them with literal colours, which saved files keep. On the page
+   these rules (CSS outranks SVG presentation attributes) let them follow the theme; the voyage
+   panel keeps its light-on-dark drawing. */
+svg:not(#cargo svg) [fill="#173b4b"] {
+  fill: var(--ink);
+}
+svg:not(#cargo svg) [stroke="#173b4b"] {
+  stroke: var(--ink);
+}
+svg:not(#cargo svg) [fill="#a53523"] {
+  fill: var(--red);
+}
+svg:not(#cargo svg) [stroke="#a53523"] {
+  stroke: var(--red);
+}
+svg:not(#cargo svg) [fill="#f8f3e7"] {
+  fill: var(--paper);
+}
+svg:not(#cargo svg) [stroke="#f8f3e7"] {
+  stroke: var(--paper);
+}
+svg:not(#cargo svg) [fill="#a6b0ab"] {
+  fill: var(--line);
+}
+svg:not(#cargo svg) [stroke="#a6b0ab"] {
+  stroke: var(--line);
+}
+svg:not(#cargo svg) [fill="#b9cbd0"] {
+  fill: var(--fig-sea);
+}
+svg:not(#cargo svg) [stroke="#b9cbd0"] {
+  stroke: var(--fig-sea);
+}
+svg:not(#cargo svg) [fill="#698895"] {
+  fill: var(--fig-coast);
+}
+svg:not(#cargo svg) [stroke="#698895"] {
+  stroke: var(--fig-coast);
+}
+svg:not(#cargo svg) [fill="#f6efde"] {
+  fill: var(--fig-sand);
+}
+svg:not(#cargo svg) [stroke="#f6efde"] {
+  stroke: var(--fig-sand);
 }

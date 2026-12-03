@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Settings on both pages (the shared workshop kit): Light, Dark ("the Aegean at night") or System theme, text size,
+  diagram label size, Greek and English shown or hidden, and reduced motion, kept in this browser and applied before
+  the first paint. Drawings follow the theme on the page; saved files keep their colours.
+- Link to Officina and to three related workshops, with one shared footer.
 - Keep a verified saved entry when a different marked network page arrives, preventing an older HTML/current-worker mismatch from blanking the app.
 
 - Audit every cached body before claiming offline readiness; refuse corrupt

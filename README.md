@@ -186,6 +186,14 @@ does not reload an edited tab automatically. A saved reading refuses changed
 source bytes, while the JSON remains available to carry the learner's inputs
 and kept comparison or check into the updated page.
 
+## Settings
+
+Both pages have a Settings button: theme (System, Light, or a dark "Aegean at night"), text size, diagram label size,
+whether the Greek and the English of the readings are shown, and motion. Choices are kept in this browser only and
+apply before the page is drawn; saved readings keep their light colours. Settings and the shelf links come from the
+workshop kit shared by the Officina workshops, vendored in `src/kit/` under its own MIT licence (`src/kit/LICENSE`);
+`npm run kit:check` fails if that copy is edited by hand.
+
 ## How the numbers work
 
 The principal stays **3,000 drachmas**, as in §10. The same clause’s **3,000 jars**

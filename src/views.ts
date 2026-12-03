@@ -68,7 +68,7 @@ export function comparison(current: Voyage, pinned: Voyage | null): string {
 export function readingHtml(id: string, choices: Reading[] = readings): string {
   const r = choices.find((r) => r.id === id) ?? choices[0];
   if (!r) return "";
-  return `<p class="eyebrow">[Demosthenes] · ${r.section} · Rennie p. ${r.page}</p><h3>${esc(r.title)}</h3><p class="greek" lang="grc">${esc(r.greek)}</p><p class="translation">${esc(r.english)}</p><p>${esc(r.note)}</p><dl class="words">${r.words.map(([form, meaning, work]) => `<div><dt lang="grc">${esc(form)}</dt><dd><strong>${esc(meaning)}</strong> ${esc(work)}</dd></div>`).join("")}</dl>`;
+  return `<p class="eyebrow">[Demosthenes] · ${r.section} · Rennie p. ${r.page}</p><h3>${esc(r.title)}</h3><p class="greek" lang="grc" data-kit-layer="original">${esc(r.greek)}</p><p class="translation" data-kit-layer="translation">${esc(r.english)}</p><p>${esc(r.note)}</p><dl class="words">${r.words.map(([form, meaning, work]) => `<div><dt lang="grc">${esc(form)}</dt><dd><strong>${esc(meaning)}</strong> ${esc(work)}</dd></div>`).join("")}</dl>`;
 }
 export function completeGreek(): string {
   return sections

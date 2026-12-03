@@ -3,6 +3,8 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { build as buildRuntime, defineConfig } from "vite";
 import assets from "./src/asset-manifest.json" with { type: "json" };
+import { workshopKit } from "./src/kit/vite";
+import { kitConfig } from "./src/kit.config";
 
 async function files(dir: string): Promise<string[]> {
   const items = await readdir(dir, { withFileTypes: true });
@@ -41,6 +43,7 @@ export default defineConfig(async ({ command }) => {
     define: { __EDITION__: JSON.stringify(edition) },
     build: { rollupOptions: { input: { voyage: "index.html", testimony: "testimony.html" } } },
     plugins: [
+      workshopKit(kitConfig),
       {
         name: "edition-marked-pages",
         transformIndexHtml(html: string) {
