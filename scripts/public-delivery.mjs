@@ -6,7 +6,7 @@ import { buildIdentity, writeReceipt } from "./build-receipt.mjs";
 import { waitForEdition } from "./current-edition.mjs";
 import { networkGate } from "./network-gate.mjs";
 
-const base = "https://antonsoo.github.io/nautikon/";
+const base = "https://anthonymerx.github.io/nautikon/";
 const out = resolve("test-results/public-delivery");
 await mkdir(out, { recursive: true });
 const build = await buildIdentity();

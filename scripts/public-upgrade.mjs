@@ -8,7 +8,7 @@ import { resolve } from "node:path";
 import { chromium, firefox } from "playwright";
 import { waitForEdition } from "./current-edition.mjs";
 
-const base = "https://antonsoo.github.io/nautikon/",
+const base = "https://anthonymerx.github.io/nautikon/",
   out = "test-results/public-upgrade";
 await mkdir(out, { recursive: true });
 const read = async (url) => {

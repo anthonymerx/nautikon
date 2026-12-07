@@ -18,7 +18,7 @@ export function mountKit(): void {
   mountMoreWorkshops(slot("kit-more"), shelf);
   mountFooter(slot("kit-footer"), shelf, {
     licence: "PolyForm Noncommercial 1.0.0",
-    repository: "https://github.com/antonsoo/nautikon",
+    repository: "https://github.com/anthonymerx/nautikon",
     sources: "sources/NOTICE.txt",
     language: "Ancient Greek",
   });

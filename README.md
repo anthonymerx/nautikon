@@ -12,8 +12,8 @@ cargo for less than the debt does not, in the ordinary default clause, erase the
 shortfall. Nautikon lets an English-speaking learner make both distinctions,
 change the facts, and read the Greek responsible for the result.
 
-[Open the voyage account](https://antonsoo.github.io/nautikon/) ·
-[Open the testimony bench](https://antonsoo.github.io/nautikon/testimony.html) ·
+[Open the voyage account](https://anthonymerx.github.io/nautikon/) ·
+[Open the testimony bench](https://anthonymerx.github.io/nautikon/testimony.html) ·
 [Source and model](docs/source-and-model.md) ·
 [Reproducible review](docs/review.md#try-the-actual-work).
 No npm package is published. Public deployment evidence is recorded separately
@@ -258,7 +258,7 @@ claims need a precise source; a test passing does not establish the claim.
 
 ## License
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`b5864f0`](https://github.com/antonsoo/nautikon/tree/b5864f0) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`b5864f0`](https://github.com/anthonymerx/nautikon/tree/b5864f0) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 Code, new English, diagrams and notes: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer.
 Perseus text and Greek excerpts: CC BY-SA 4.0. Printed scans are public-domain
